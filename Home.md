@@ -47,7 +47,7 @@ Welcome to the university-management wiki!
 ## 🧠 المطور
 **Attef Ali**  
 مشرف الورشة الفنية ومهندس الأتمتة المؤسسية  
-📍 كلية الهندسة – جامعة صنعاء  
+📍
 📧 attef7474@gmail.com  
 
 ---
